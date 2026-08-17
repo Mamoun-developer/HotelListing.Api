@@ -4,3 +4,46 @@ GET {{HotelListing.Api_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{HotelListing.Api_HostAddress}}/api/hotel
+
+###
+
+POST {{HotelListing.Api_HostAddress}}/api/hotel
+Content-Type: application/json
+
+{
+  //Hotel
+}
+
+###
+
+@id=0
+DELETE {{HotelListing.Api_HostAddress}}/api/hotel/{{id}}
+
+###
+
+GET {{HotelListing.Api_HostAddress}}/api/hotel/{{id}}
+
+###
+
+@id=1
+PUT {{HotelListing.Api_HostAddress}}/api/hotel/{{id}}
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Sheraton",
+  "address": "Amman",
+  "rating": 3
+}
+
+###
+@id=1
+GET {{HotelListing.Api_HostAddress}}/api/hotel/{{id}}
+
+###
+
+GET {{HotelListing.Api_HostAddress}}/api/hotel
+
+###

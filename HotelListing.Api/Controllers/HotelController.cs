@@ -11,7 +11,7 @@ namespace HotelListing.Api.Controllers
     [ApiController]
     public class HotelController : ControllerBase
     {
-        private List<Hotel> hotels = new List<Hotel>()
+        private static List<Hotel> hotels = new List<Hotel>()
         {
             new Hotel() { Id = 1, Name = "Sheraton", Address = "Amman", Rating = 5.0 },
             new Hotel() { Id = 2, Name = "Sammar", Address = "Zarqa", Rating = 4.0 }
